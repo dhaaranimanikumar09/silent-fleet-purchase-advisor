@@ -1,0 +1,5 @@
+device_id,area,model,system_type,median_soh,min_soh,median_temperature,max_temperature,max_cell_imbalance,median_soc,low_soh_flag,cell_imbalance_flag,high_temperature_flag,fault_readings,priority_score,priority_level
+SV-0004,Sarjapur Road,Suryavolt Helios 3750,solar_hybrid,92.0,88.9,27.1,37.1,201.0,20.0,False,True,False,3941.0,5,Priority
+SV-0035,BTM Layout,Suryavolt Helios 3750,solar_hybrid,98.3,95.6,26.3,35.3,174.0,76.0,False,True,False,2991.0,5,Priority
+SV-0044,Electronic City Phase 1,Suryavolt Helios 1800,solar_hybrid,90.5,85.9,29.1,41.0,116.0,19.1,False,True,False,1856.0,5,Priority
+SV-0054,Whitefield,Suryavolt Helios 2750,solar_hybrid,96.2,93.2,29.2,40.9,218.0,19.3,False,True,False,5628.0,5,Priority

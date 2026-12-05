@@ -1,0 +1,51 @@
+device_id,area,model,system_type,median_soh,min_soh,median_temperature,max_temperature,max_cell_imbalance,median_soc,low_soh_flag,cell_imbalance_flag,high_temperature_flag,fault_readings,priority_score,priority_level
+SV-0004,Sarjapur Road,Suryavolt Helios 3750,solar_hybrid,92.0,88.9,27.1,37.1,201.0,20.0,False,True,False,3941.0,5,Priority
+SV-0035,BTM Layout,Suryavolt Helios 3750,solar_hybrid,98.3,95.6,26.3,35.3,174.0,76.0,False,True,False,2991.0,5,Priority
+SV-0044,Electronic City Phase 1,Suryavolt Helios 1800,solar_hybrid,90.5,85.9,29.1,41.0,116.0,19.1,False,True,False,1856.0,5,Priority
+SV-0054,Whitefield,Suryavolt Helios 2750,solar_hybrid,96.2,93.2,29.2,40.9,218.0,19.3,False,True,False,5628.0,5,Priority
+SV-0017,Marathahalli,Suryavolt Helios 1800,solar_hybrid,93.2,89.4,28.0,39.6,79.0,19.6,False,False,False,91.0,2,Monitor
+SV-0008,Electronic City Phase 1,Suryavolt Helios 3750,solar_hybrid,94.4,92.3,26.9,36.1,41.0,75.0,False,False,False,137.0,2,Monitor
+SV-0011,Whitefield,Suryavolt Aria Pro 1000,home_ups,,,29.6,40.1,,100.0,False,False,False,104769.0,2,Monitor
+SV-0005,Yelahanka,Suryavolt Aria Pro 1100,home_ups,,,26.6,39.0,,100.0,False,False,False,105029.0,2,Monitor
+SV-0007,Marathahalli,Suryavolt Helios 2750,solar_hybrid,93.3,89.7,28.6,40.3,91.0,19.5,False,False,False,836.0,2,Monitor
+SV-0013,Kadugodi,Suryavolt Helios 3750,solar_hybrid,90.9,87.5,27.2,37.3,71.0,20.3,False,False,False,139.0,2,Monitor
+SV-0019,Whitefield,Suryavolt Helios 3750,solar_hybrid,90.8,87.3,26.9,36.5,74.0,22.0,False,False,False,346.0,2,Monitor
+SV-0014,Indiranagar,Suryavolt Helios 3750,solar_hybrid,91.8,88.2,29.2,39.4,70.0,21.1,False,False,False,168.0,2,Monitor
+SV-0015,Marathahalli,Suryavolt Aria Connect 1650,home_ups,,,29.4,38.6,,100.0,False,False,False,3180.0,2,Monitor
+SV-0016,Jayanagar,Suryavolt Helios 1150,solar_hybrid,94.1,91.3,26.27777777777778,35.27777777777778,50.0,19.8,False,False,False,40.0,2,Monitor
+SV-0018,Yelahanka,Suryavolt Helios 3750,solar_hybrid,96.2,95.3,26.8,36.0,40.0,100.0,False,False,False,100.0,2,Monitor
+SV-0009,Whitefield,Suryavolt Aria Pro 1100,home_ups,,,27.6,39.6,,100.0,False,False,False,104739.0,2,Monitor
+SV-0012,Peenya Industrial Area,Suryavolt Helios 8750,solar_hybrid,95.3,93.1,26.7,35.8,40.0,49.2,False,False,False,187.0,2,Monitor
+SV-0002,Koramangala,Suryavolt Helios 3750,solar_hybrid,96.0,95.1,26.9,36.1,43.0,100.0,False,False,False,79.0,2,Monitor
+SV-0052,Indiranagar,Suryavolt Aria Pro 1100,home_ups,,,26.2,35.6,,100.0,False,False,False,104860.0,2,Monitor
+SV-0047,Indiranagar,Suryavolt Aria Connect 3750,home_ups,,,25.9,35.1,,100.0,False,False,False,26.0,2,Monitor
+SV-0050,Peenya Industrial Area,Suryavolt Aria Pro 2250,home_ups,,,25.9,35.0,,100.0,False,False,False,184.0,2,Monitor
+SV-0021,Electronic City Phase 1,Suryavolt Helios 3750,solar_hybrid,96.3,95.5,26.4,35.7,41.0,100.0,False,False,False,135.0,2,Monitor
+SV-0027,Koramangala,Suryavolt Aria Pro 2250,home_ups,,,27.6,36.7,,100.0,False,False,False,84.0,2,Monitor
+SV-0026,Electronic City Phase 1,Suryavolt Aria Pro 1000,home_ups,,,26.8,36.0,,100.0,False,False,False,104660.0,2,Monitor
+SV-0024,Jayanagar,Suryavolt Helios 2750,solar_hybrid,94.4,91.8,26.4,35.4,49.0,64.2,False,False,False,40.0,2,Monitor
+SV-0023,Kadugodi,Suryavolt Helios 1800,solar_hybrid,95.0,93.1,28.72222222222222,37.77777777777778,75.0,19.5,False,False,False,1354.0,2,Monitor
+SV-0034,BTM Layout,Suryavolt Helios 1800,solar_hybrid,94.3,92.0,26.9,35.9,57.0,19.8,False,False,False,60.0,2,Monitor
+SV-0030,Koramangala,Suryavolt Helios 3750,solar_hybrid,94.1,91.6,28.5,39.0,79.0,19.1,False,False,False,6499.0,2,Monitor
+SV-0032,Kengeri,Suryavolt Helios 1800,solar_hybrid,95.0,92.9,27.277777777777775,36.5,52.0,19.6,False,False,False,200.0,2,Monitor
+SV-0031,Sarjapur Road,Suryavolt Aria Connect 3750,home_ups,,,25.8,34.9,,100.0,False,False,False,15.0,2,Monitor
+SV-0037,Sarjapur Road,Suryavolt Helios 3750,solar_hybrid,98.1,96.0,27.5,36.7,33.0,77.0,False,False,False,12.0,2,Monitor
+SV-0039,Yelahanka,Suryavolt Aria Pro 1000,home_ups,,,26.4,35.6,,100.0,False,False,False,104879.0,2,Monitor
+SV-0028,Whitefield,Suryavolt Helios 3750,solar_hybrid,95.3,93.2,27.7,36.8,44.0,74.7,False,False,False,172.0,2,Monitor
+SV-0025,Whitefield,Suryavolt Aria Connect 1650,home_ups,,,28.7,37.8,,100.0,False,False,False,3528.0,2,Monitor
+SV-0053,Yelahanka,Suryavolt Helios 3750,solar_hybrid,94.7,92.2,27.6,36.8,47.0,74.8,False,False,False,181.0,2,Monitor
+SV-0051,Koramangala,Suryavolt Aria Pro 1100,home_ups,,,28.9,38.1,,100.0,False,False,False,104857.0,2,Monitor
+SV-0045,Jayanagar,Suryavolt Aria Connect 1650,home_ups,,,28.5,37.7,,100.0,False,False,False,3556.0,2,Monitor
+SV-0049,Peenya Industrial Area,Suryavolt Aria Pro 1100,home_ups,,,28.3,37.5,,100.0,False,False,False,104893.0,2,Monitor
+SV-0041,BTM Layout,Suryavolt Aria Pro 1100,home_ups,,,28.5,37.6,,100.0,False,False,False,104808.0,2,Monitor
+SV-0043,Peenya Industrial Area,Suryavolt Helios 3750,solar_hybrid,93.0,90.8,28.3,39.2,79.0,18.3,False,False,False,7311.0,2,Monitor
+SV-0038,Kengeri,Suryavolt Helios 1800,solar_hybrid,91.2,87.5,27.9,38.8,74.0,19.6,False,False,False,207.0,2,Monitor
+SV-0001,Sarjapur Road,Suryavolt Aria 1100,home_ups,,,27.11111111111111,36.22222222222222,,100.0,False,False,False,0.0,0,Routine
+SV-0020,Kengeri,Suryavolt Aria 800,home_ups,,,26.0,36.111111111111114,,100.0,False,False,False,0.0,0,Routine
+SV-0006,Peenya Industrial Area,Suryavolt Aria Max 1600,home_ups,,,26.999999999999996,36.388888888888886,,100.0,False,False,False,0.0,0,Routine
+SV-0029,Kengeri,Suryavolt Aria 1100,home_ups,,,26.27777777777778,35.388888888888886,,100.0,False,False,False,0.0,0,Routine
+SV-0022,Kadugodi,Suryavolt Aria Max 1600,home_ups,,,26.22222222222222,36.111111111111114,,100.0,False,False,False,0.0,0,Routine
+SV-0036,Peenya Industrial Area,Suryavolt Aria 1100,home_ups,,,29.61111111111111,41.5,,100.0,False,False,False,0.0,0,Routine
+SV-0033,Electronic City Phase 1,Suryavolt Aria 1100,home_ups,,,27.61111111111111,37.77777777777778,,100.0,False,False,False,0.0,0,Routine
+SV-0046,Kadugodi,Suryavolt Aria 1100,home_ups,,,27.22222222222222,36.27777777777778,,100.0,False,False,False,0.0,0,Routine
+SV-0048,BTM Layout,Suryavolt Aria 800,home_ups,,,26.888888888888893,36.0,,100.0,False,False,False,0.0,0,Routine
